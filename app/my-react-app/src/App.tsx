@@ -1,4 +1,5 @@
 import './App.css'
+import Countdown from './components/Countdown'
 
 function App() {
   return (
@@ -16,7 +17,12 @@ function App() {
         <section className="top-row">
           <aside className="sidebar">Sidebar</aside>
           <div className="top-stack">
-            <section className="feature">Feature</section>
+            <section className="feature">
+              <Countdown
+                target="2026-12-03T17:00:00-08:00"
+                label="Countdown to Thursday, 5 PM"
+              />
+            </section>
             <section className="highlight">Highlight</section>
           </div>
         </section>

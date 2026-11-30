@@ -1,7 +1,7 @@
 :root {
-  --header-bg: #b5e61d;
-  --sidebar-bg: #ed1c24;
-  --feature-bg: #ff7f27;
+  --header-bg: #93CAF4;
+  --sidebar-bg: #E8F4FF;
+  --feature-bg: #E4EBF0;
   --highlight-bg: #00a2e8;
   --band1-bg: #3f48cc;
   --band2-bg: #a349a4;
@@ -74,7 +74,7 @@ body {
   grid-template-columns: 1fr 2fr;
   padding: 0 !important;
   border: none !important;
-  min-height: 280px;
+  min-height: 500px;
 }
 
 .sidebar {
@@ -110,4 +110,75 @@ body {
   padding: 0.75rem 1rem;
   background: var(--footer-bg);
   border: var(--border);
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.countdown {
+  text-align: center;
+  width: 100%;
+}
+
+.countdown-label {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #7A95A8;
+}
+
+.countdown-boxes {
+  display: flex;
+  justify-content: center;
+  gap: clamp(0.5rem, 2vw, 1.25rem);
+}
+
+.countdown-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: clamp(4.5rem, 12vw, 9rem);
+  padding: 0.75rem 0.5rem 0.5rem;
+  border-radius: 6px;
+}
+
+.countdown-number {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: #F5B800;
+}
+
+.countdown-unit {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: #7A95A8;
+}
+
+.countdown-done {
+  margin: 0;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #F5B800;
+}
+
+@media (max-width: 600px) {
+  .countdown-boxes {
+    flex-wrap: wrap;
+  }
+
+  .countdown-box {
+    flex: 0 0 calc(50% - 0.5rem);
+  }
 }
