@@ -23,11 +23,20 @@ function App() {
                 label="Countdown to Thursday, 5 PM"
               />
             </section>
-            <section className="highlight">Highlight</section>
+            <section className="highlight">
+              <h3>Book</h3>
+              <h3>Author</h3>
+              <h3>Details</h3>
+              <h3>Pages</h3>
+            </section>
           </div>
         </section>
 
-        <section className="band band-primary">Primary band</section>
+        <section className="band band-primary">
+          <div className="primary-band-quote">
+            <h2><i>"a mind needs a book as a sword needs a whetstone, if it is to keep its edge"</i> - Tyrion Lannister</h2>
+          </div>
+        </section>
         <section className="band band-secondary">Secondary band</section>
       </main>
 

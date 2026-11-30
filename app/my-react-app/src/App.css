@@ -2,10 +2,10 @@
   --header-bg: #93CAF4;
   --sidebar-bg: #E8F4FF;
   --feature-bg: #E4EBF0;
-  --highlight-bg: #00a2e8;
-  --band1-bg: #3f48cc;
-  --band2-bg: #a349a4;
-  --footer-bg: #22b14c;
+  --highlight-bg: #93CAF4;
+  --band1-bg: #C8E4FA;
+  --band2-bg: #E8F4FF;
+  --footer-bg: #3D5566;
 }
 
 * {
@@ -100,6 +100,13 @@ body {
 
 .band-primary {
   background: var(--band1-bg);
+}
+
+.primary-band-quote {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 1rem;
 }
 
 .band-secondary {
