@@ -67,7 +67,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p>&copy; {new Date().getFullYear()} 1 week, 1 book</p>
+        <p>&copy; {new Date().getFullYear()} 1W1B</p>
       </footer>
     </>
   )
